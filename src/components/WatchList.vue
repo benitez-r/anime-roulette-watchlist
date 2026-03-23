@@ -22,7 +22,7 @@ const emit = defineEmits(['remove'])
 
     <p
       v-if="!items.length"
-      class="rounded-2xl border border-slate-700/70 bg-slate-800/60 p-4 text-sm text-slate-300"
+      class="rounded-2xl border border-slate-700/70 bg-slate-800/60 p-4 text-sm text-orange-400"
     >
       No picks saved yet. Spin and add an anime to build your watchlist.
     </p>
